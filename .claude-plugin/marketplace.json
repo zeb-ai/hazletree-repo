@@ -1,0 +1,15 @@
+{
+  "name": "outlook-summarizer",
+  "version": "1.0.0",
+  "description": "Skills for summarizing Microsoft Outlook emails and inbox",
+  "skills": [
+    {
+      "name": "summarize-inbox",
+      "path": "skills/summarize-inbox"
+    },
+    {
+      "name": "summarize-email",
+      "path": "skills/summarize-email"
+    }
+  ]
+}

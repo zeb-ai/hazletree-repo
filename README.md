@@ -1,27 +1,18 @@
-# Outlook Summarizer Plugin for Claude Cowork
+# Hazletree Repo — Claude Cowork Plugin
 
-A Claude Cowork plugin with two skills for summarizing Microsoft Outlook emails.
+This repository is a Claude Cowork plugin marketplace for the **Outlook Summarizer** plugin.
 
-## Skills
+## Plugin: outlook-summarizer
 
-### `/summarize-inbox`
-Summarizes your entire Outlook inbox, grouping emails by priority:
-- 🔴 Urgent / Action Required
-- 🟡 FYI / Read Later
-- 🟢 Done / No Action Needed
+Skills for summarizing Microsoft Outlook emails and inbox.
 
-### `/summarize-email`
-Deep-dives a single email with key points, required actions, and a suggested reply.
+### Skills included
+
+- **`/summarize-inbox`** — Summarizes your Outlook inbox grouped by priority (Urgent, FYI, Done)
+- **`/summarize-email`** — Deep-dives a single email with key points, action items, and a suggested reply
 
 ## Installation
 
-1. In Claude Cowork, go to **Customize → Plugins → +**
-2. Choose **Add from a repository**
-3. Paste this repository's GitHub URL
-4. Click **Sync**
-
-The skills will appear in your `/` slash menu immediately.
-
-## Usage with Outlook Connector
-
-If you have an Outlook connector configured, `/summarize-inbox` will fetch your emails automatically. Without a connector, simply paste your email content and invoke the skill.
+1. In Claude Desktop → **Configure third-party inference → Plugins & skills**
+2. Add this repository: `zeb-ai/hazletree-repo`
+3. Click **Save Changes → Apply Changes**
