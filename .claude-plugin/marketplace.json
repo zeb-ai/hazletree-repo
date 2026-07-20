@@ -1,15 +1,19 @@
 {
   "name": "outlook-summarizer",
-  "version": "1.0.0",
-  "description": "Skills for summarizing Microsoft Outlook emails and inbox",
+  "version": "1.1.0",
+  "description": "GitHub productivity skills — summarize repos, commits, issues and PRs",
   "skills": [
     {
-      "name": "summarize-inbox",
-      "path": "skills/summarize-inbox"
+      "name": "github-repo-summary",
+      "path": "skills/github-repo-summary"
     },
     {
-      "name": "summarize-email",
-      "path": "skills/summarize-email"
+      "name": "github-recent-commits",
+      "path": "skills/github-recent-commits"
+    },
+    {
+      "name": "github-open-issues",
+      "path": "skills/github-open-issues"
     }
   ]
 }
